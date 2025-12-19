@@ -1,0 +1,29 @@
+# config.yaml
+fetcher: gitdiff
+processor: rag_processor
+handler: rag_handler
+
+engine:
+  path: rag_engine
+  class: RAGAnalyzerEngine
+
+item:
+  path: parse_with_llm.base.item
+  class: CommitItem
+
+processor_args:
+  api_keys: []
+  base_url: ""
+  prompt_path: "prompts/prompt.yaml"
+  # the number of top k similar commits
+  top_k: 3
+
+handler_args:
+  path: "dataset/commit_label/effcient.csv"
+
+api_keys: []
+# vector dimension(OpenAI text-embedding-ada-002 dimension)
+VECTOR_DIM: 1536
+DATA_PATH: "dataset/commit_label/bug_with_non_foxy.csv"
+# middleware: []
+# validator: null

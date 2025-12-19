@@ -1,0 +1,52 @@
+.vscode
+__pycache__
+.DS_Store
+
+[0-9]*
+prompt*.txt
+
+test
+*test*.*
+[0-9]*.log
+[0-9]*.txt
+readme.md
+*deprecated.py
+unmatch_patch.txt
+
+# 数据集部分
+dataset/*
+dataset/ros_packages/*
+dataset/commit_data/*
+dataset/api_get/*
+dataset/bug_label/*
+!dataset/ros_packages/
+!dataset/ros_packages/merged_data.csv
+!dataset/commit_label/
+dataset/commit_label/bug_with_non_foxy copy.csv
+dataset/commit_label/bug_with_non_foxy.xlsx
+dataset/commit_label/bug_with_non_foxy copy.xlsx
+!dataset/commit_label/bug_with_non_foxy.csv
+!dataset/commit_data/
+!dataset/commit_data/manual_check.csv
+!dataset/api_get/
+!dataset/api_get/merge_with_label.csv
+!dataset/bug_label/
+!dataset/bug_label/candidate.csv
+
+
+
+# 程序部分
+roscan/analysis/coolscrapy/coolscrapy/*.json
+roscan/analysis/coolscrapy/coolscrapy/*.log
+roscan/analysis/github_api/**/*.csv
+roscan/analysis/github_analysis
+script/data_analysis
+/rag_commit_classification
+/ros_llm
+/script
+
+
+# 实验结果
+r[0-9]*/
+r[0-9]*.txt
+[0-9a-f]*.txt
