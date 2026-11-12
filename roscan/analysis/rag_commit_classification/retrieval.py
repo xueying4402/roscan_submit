@@ -111,7 +111,7 @@ def build_faiss_index(
 
 def retrieve_similar_commits(new_commit_message, new_diff_file, index:VectorStoreIndex, key, top_k=3):
     query_text = f"Commit Message: {new_commit_message}\nDiff File: {new_diff_file}"
-    client = OpenAI(model="gpt-4o-mini")
+    client = OpenAI(model="gpt-5.4")
     query_engine = index.as_query_engine(llm=client, similarity_top_k=top_k)
     results = query_engine.query(query_text)  #  commit
     return [node.node.text for node in results.source_nodes[:top_k]]

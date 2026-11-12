@@ -41,7 +41,7 @@ def analyze_issue_with_gpt4(system_message, issue_content, use_gpt4=False):
     ]
     while completion is None and retries < max_retries:
         try:
-            completion = client.chat.completions.create(model="gpt-4o-2024-08-06", messages=message, temperature=0.7)
+            completion = client.chat.completions.create(model="gpt-5.4", messages=message, temperature=0.7)
             print(f"completion: {completion} \n\n\ncontent: {completion.choices[0].message.content}")
         except openai.OpenAIError as e:
             if isinstance(e, openai.BadRequestError):

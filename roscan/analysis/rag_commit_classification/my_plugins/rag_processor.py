@@ -39,7 +39,7 @@ class RAGProcessor(CommitProcessor):
         client = OpenAI(api_key=key,
                         base_url=self.base_url)
         response = client.chat.completions.create(
-            model="gpt-4o-mini",
+            model="gpt-5.4",
             messages=[
                 {"role": "system", "content": self.system_prompt},
                 {"role": "user", "content": user_prompt},
